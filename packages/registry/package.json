@@ -5,7 +5,7 @@
   "description": "Component registry for Loopcod UI",
   "license": "MIT",
   "scripts": {
-    "build": "node scripts/build-registry.js",
+    "build": "node init && node scripts/build-registry.js",
     "validate": "node scripts/validate.js"
   },
   "devDependencies": {

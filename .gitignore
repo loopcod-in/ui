@@ -11,14 +11,12 @@ build
 .turbo
 
 # Environment files (keep .env for telemetry setting)
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
 # IDE
 .idea
-.vscode
 *.swp
 *.swo
 *~
@@ -43,3 +41,7 @@ coverage
 
 # Exclude loopcod-website (separate repo)
 loopcod-website/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
